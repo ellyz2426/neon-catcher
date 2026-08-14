@@ -1,0 +1,69 @@
+<style>
+  .root {
+    flex-direction: column;
+    align-items: center;
+    padding: 28;
+    gap: 12;
+    background-color: rgba(0, 12, 8, 0.94);
+    border-radius: 16;
+    border-width: 2;
+    border-color: rgba(0, 200, 255, 0.5);
+    width: 380;
+  }
+  .title {
+    font-size: 26;
+    color: #00ccff;
+    margin-bottom: 6;
+  }
+  .section-title {
+    font-size: 16;
+    color: #00ff8c;
+    margin-top: 4;
+  }
+  .text {
+    font-size: 13;
+    color: rgba(255, 255, 255, 0.8);
+  }
+  .divider {
+    height: 1;
+    background-color: rgba(0, 200, 255, 0.2);
+    width: 320;
+  }
+  .btn {
+    padding: 12;
+    background-color: rgba(0, 200, 255, 0.12);
+    border-radius: 8;
+    border-width: 1;
+    border-color: rgba(0, 200, 255, 0.3);
+    width: 260;
+    align-items: center;
+    cursor: pointer;
+    margin-top: 8;
+  }
+  .btn-text {
+    font-size: 16;
+    color: #00ccff;
+  }
+</style>
+<Panel class="root">
+  <div class="title">HOW TO PLAY</div>
+  <div class="section-title">VR CONTROLS</div>
+  <div class="text">Trigger: Swing net to catch</div>
+  <div class="text">Grip: Activate lure pulse</div>
+  <div class="text">Pointer: Aim at insects</div>
+  <div class="divider"></div>
+  <div class="section-title">BROWSER CONTROLS</div>
+  <div class="text">Left Click: Catch insects</div>
+  <div class="text">Right Click / Space: Lure pulse</div>
+  <div class="text">Mouse: Aim net</div>
+  <div class="text">Escape: Pause</div>
+  <div class="divider"></div>
+  <div class="section-title">TIPS</div>
+  <div class="text">Catch insects before time runs out!</div>
+  <div class="text">Chain catches for combo multipliers</div>
+  <div class="text">Use lure pulse to attract nearby bugs</div>
+  <div class="text">Rare phoenix moths are worth 100 pts</div>
+  <div class="btn" id="btn-tutorial-back">
+    <div class="btn-text">GOT IT</div>
+  </div>
+</Panel>

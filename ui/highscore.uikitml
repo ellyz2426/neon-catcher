@@ -1,0 +1,87 @@
+<style>
+  .root {
+    flex-direction: column;
+    align-items: center;
+    padding: 28;
+    gap: 10;
+    background-color: rgba(0, 12, 8, 0.94);
+    border-radius: 16;
+    border-width: 2;
+    border-color: rgba(255, 204, 0, 0.5);
+    width: 340;
+  }
+  .title {
+    font-size: 26;
+    color: #ffcc00;
+    margin-bottom: 6;
+  }
+  .entry {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 280;
+    padding: 6;
+    background-color: rgba(255, 204, 0, 0.06);
+    border-radius: 4;
+  }
+  .rank {
+    font-size: 14;
+    color: rgba(255, 204, 0, 0.7);
+    width: 30;
+  }
+  .name {
+    font-size: 14;
+    color: #ffffff;
+    width: 100;
+  }
+  .hs-score {
+    font-size: 16;
+    color: #ffcc00;
+  }
+  .btn {
+    padding: 12;
+    background-color: rgba(255, 204, 0, 0.12);
+    border-radius: 8;
+    border-width: 1;
+    border-color: rgba(255, 204, 0, 0.3);
+    width: 260;
+    align-items: center;
+    cursor: pointer;
+    margin-top: 8;
+  }
+  .btn-text {
+    font-size: 16;
+    color: #ffcc00;
+  }
+</style>
+<Panel class="root">
+  <div class="title">HIGH SCORES</div>
+  <div class="entry">
+    <div class="rank">1.</div>
+    <div class="name" id="hs-name-1">---</div>
+    <div class="hs-score" id="hs-score-1">0</div>
+  </div>
+  <div class="entry">
+    <div class="rank">2.</div>
+    <div class="name" id="hs-name-2">---</div>
+    <div class="hs-score" id="hs-score-2">0</div>
+  </div>
+  <div class="entry">
+    <div class="rank">3.</div>
+    <div class="name" id="hs-name-3">---</div>
+    <div class="hs-score" id="hs-score-3">0</div>
+  </div>
+  <div class="entry">
+    <div class="rank">4.</div>
+    <div class="name" id="hs-name-4">---</div>
+    <div class="hs-score" id="hs-score-4">0</div>
+  </div>
+  <div class="entry">
+    <div class="rank">5.</div>
+    <div class="name" id="hs-name-5">---</div>
+    <div class="hs-score" id="hs-score-5">0</div>
+  </div>
+  <div class="btn" id="btn-hs-back">
+    <div class="btn-text">BACK</div>
+  </div>
+</Panel>
