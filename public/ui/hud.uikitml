@@ -1,0 +1,69 @@
+<style>
+  .root {
+    flex-direction: column;
+    padding: 16;
+    gap: 8;
+    background-color: rgba(0, 12, 8, 0.8);
+    border-radius: 10;
+    border-width: 1;
+    border-color: rgba(0, 255, 140, 0.3);
+    width: 260;
+  }
+  .row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .label {
+    font-size: 13;
+    color: rgba(0, 255, 140, 0.7);
+  }
+  .value {
+    font-size: 18;
+    color: #00ff8c;
+  }
+  .big-value {
+    font-size: 28;
+    color: #ffffff;
+  }
+  .combo {
+    font-size: 22;
+    color: #ffcc00;
+  }
+  .wave-label {
+    font-size: 15;
+    color: #00ccff;
+  }
+  .divider {
+    height: 1;
+    background-color: rgba(0, 255, 140, 0.2);
+    width: 228;
+  }
+</style>
+<Panel class="root">
+  <div class="row">
+    <div class="label">SCORE</div>
+    <div class="big-value" id="score">0</div>
+  </div>
+  <div class="divider"></div>
+  <div class="row">
+    <div class="label">WAVE</div>
+    <div class="wave-label" id="wave">1 / 8</div>
+  </div>
+  <div class="row">
+    <div class="label">CAUGHT</div>
+    <div class="value" id="caught">0 / 0</div>
+  </div>
+  <div class="row">
+    <div class="label">COMBO</div>
+    <div class="combo" id="combo">x1</div>
+  </div>
+  <div class="row">
+    <div class="label">TIME</div>
+    <div class="value" id="timer">0:30</div>
+  </div>
+  <div class="row">
+    <div class="label">LIVES</div>
+    <div class="value" id="lives">3</div>
+  </div>
+</Panel>

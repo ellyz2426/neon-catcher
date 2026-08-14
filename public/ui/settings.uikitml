@@ -1,0 +1,71 @@
+<style>
+  .root {
+    flex-direction: column;
+    align-items: center;
+    padding: 28;
+    gap: 14;
+    background-color: rgba(0, 12, 8, 0.94);
+    border-radius: 16;
+    border-width: 2;
+    border-color: rgba(0, 255, 140, 0.5);
+    width: 340;
+  }
+  .title {
+    font-size: 26;
+    color: #00ff8c;
+    margin-bottom: 6;
+  }
+  .row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 260;
+  }
+  .label {
+    font-size: 16;
+    color: rgba(255, 255, 255, 0.7);
+  }
+  .btn {
+    padding: 10;
+    background-color: rgba(0, 255, 140, 0.15);
+    border-radius: 6;
+    border-width: 1;
+    border-color: rgba(0, 255, 140, 0.3);
+    cursor: pointer;
+    min-width: 80;
+    align-items: center;
+  }
+  .btn-text {
+    font-size: 15;
+    color: #00ff8c;
+  }
+  .back-btn {
+    padding: 12;
+    background-color: rgba(0, 255, 140, 0.12);
+    border-radius: 8;
+    border-width: 1;
+    border-color: rgba(0, 255, 140, 0.3);
+    width: 260;
+    align-items: center;
+    cursor: pointer;
+    margin-top: 8;
+  }
+</style>
+<Panel class="root">
+  <div class="title">SETTINGS</div>
+  <div class="row">
+    <div class="label">VOLUME</div>
+    <div class="btn" id="btn-volume">
+      <div class="btn-text" id="volume-text">HIGH</div>
+    </div>
+  </div>
+  <div class="row">
+    <div class="label">DIFFICULTY</div>
+    <div class="btn" id="btn-difficulty">
+      <div class="btn-text" id="difficulty-text">NORMAL</div>
+    </div>
+  </div>
+  <div class="back-btn" id="btn-settings-back">
+    <div class="btn-text">BACK</div>
+  </div>
+</Panel>

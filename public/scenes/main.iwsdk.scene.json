@@ -1,0 +1,72 @@
+{
+  "version": "iwsdk.scene.v1",
+  "units": "meters",
+  "components": {
+    "com.iwsdk.components.DomeGradient": {
+      "sky": [0.01, 0.02, 0.05, 1],
+      "equator": [0.02, 0.05, 0.03, 1],
+      "ground": [0.01, 0.03, 0.02, 1],
+      "intensity": 0.3
+    },
+    "com.iwsdk.components.IBLGradient": {
+      "sky": [0.05, 0.08, 0.12, 1],
+      "equator": [0.03, 0.06, 0.04, 1],
+      "ground": [0.02, 0.04, 0.03, 1],
+      "intensity": 0.4
+    }
+  },
+  "nodes": [
+    {
+      "id": "menu-panel",
+      "name": "Menu Panel",
+      "content": { "type": "asset", "asset": "menu-panel" },
+      "transform": { "position": [0, 1.6, -2.5], "scale": 0.4 },
+      "components": { "RayInteractable": {} }
+    },
+    {
+      "id": "hud-panel",
+      "name": "HUD Panel",
+      "content": { "type": "asset", "asset": "hud-panel" },
+      "transform": { "position": [-2.2, 2.0, -1.5], "scale": 0.3 },
+      "components": {
+        "RayInteractable": {},
+        "ScreenSpace": { "top": "10px", "left": "10px", "width": "22vw", "height": "25%" }
+      }
+    },
+    {
+      "id": "game-over-panel",
+      "name": "Game Over Panel",
+      "content": { "type": "asset", "asset": "game-over-panel" },
+      "transform": { "position": [0, 1.6, -2.5], "scale": 0.4 },
+      "components": { "RayInteractable": {} }
+    },
+    {
+      "id": "settings-panel",
+      "name": "Settings Panel",
+      "content": { "type": "asset", "asset": "settings-panel" },
+      "transform": { "position": [0, 1.6, -2.5], "scale": 0.4 },
+      "components": { "RayInteractable": {} }
+    },
+    {
+      "id": "tutorial-panel",
+      "name": "Tutorial Panel",
+      "content": { "type": "asset", "asset": "tutorial-panel" },
+      "transform": { "position": [0, 1.6, -2.5], "scale": 0.4 },
+      "components": { "RayInteractable": {} }
+    },
+    {
+      "id": "highscore-panel",
+      "name": "High Score Panel",
+      "content": { "type": "asset", "asset": "highscore-panel" },
+      "transform": { "position": [0, 1.6, -2.5], "scale": 0.4 },
+      "components": { "RayInteractable": {} }
+    },
+    {
+      "id": "pause-panel",
+      "name": "Pause Panel",
+      "content": { "type": "asset", "asset": "pause-panel" },
+      "transform": { "position": [0, 1.6, -2.0], "scale": 0.4 },
+      "components": { "RayInteractable": {} }
+    }
+  ]
+}
